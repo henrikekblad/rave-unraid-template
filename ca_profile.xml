@@ -1,0 +1,10 @@
+<CommunityApplications>
+  <Profile>
+Unraid template for **Rave**, a fast self-hosted webmail that collects the mail of your Gmail, Outlook.com, work and other accounts into a mailbox of your own.
+
+The template runs the all-in-one image (Rave with its own Dovecot), so no separate mail server is needed. Source code, documentation and releases are at https://github.com/henrikekblad/rave. For help, use the support thread on the Unraid forum or GitHub Issues.
+  </Profile>
+  <Icon>https://rave.sensnology.se/apple-touch-icon.png</Icon>
+  <WebPage>https://rave.sensnology.se</WebPage>
+  <Forum>https://forums.unraid.net/topic/201566-support-henrikekblad-rave-self-hosted-webmail/</Forum>
+</CommunityApplications>
